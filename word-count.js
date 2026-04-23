@@ -15,7 +15,14 @@ function main() {
     process.exit(1);
     return;
   }
-  const content = fs.readFileSync(file, 'utf8');
+  let content;
+  try {
+    content = fs.readFileSync(file, 'utf8');
+  } catch {
+    console.error(`Error: cannot read file '${file}'`);
+    process.exit(1);
+    return;
+  }
   console.log(`words: ${countWords(content)}, lines: ${countLines(content)}`);
 }
 
