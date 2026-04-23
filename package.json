@@ -1,0 +1,24 @@
+{
+  "name": "spec-e2e-empty",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/transtan1026/spec-e2e-empty.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/transtan1026/spec-e2e-empty/issues"
+  },
+  "homepage": "https://github.com/transtan1026/spec-e2e-empty#readme",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
