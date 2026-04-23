@@ -3,7 +3,7 @@ function pad(n) {
 }
 
 function formatDate(date, fmt) {
-  const year = date.getFullYear();
+  const year = String(date.getFullYear()).padStart(4, '0');
   const month = date.getMonth() + 1; // 0-based → 1-based
   const day = date.getDate();
   return fmt
