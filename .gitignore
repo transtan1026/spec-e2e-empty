@@ -2,3 +2,4 @@ node_modules/
 
 # my-spec（策略 A：全部 commit）
 # .myspec/
+.worktrees/
